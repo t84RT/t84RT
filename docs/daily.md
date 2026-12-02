@@ -1,74 +1,74 @@
 # 📱 Tophub 科技热榜日报
 
-> 更新时间：2026-12-01 12:25:30
+> 更新时间：2026-12-02 18:38:51
 > 数据来源：[Tophub 科技热榜](https://tophub.today/c/tech)
-> 共抓取 199 条
+> 共抓取 200 条
 
 ---
 
 ## 🔄 滚动播报（自动轮播）
 
 <ul>
-<li>🔹 1. Claude连生图模型都没有，为什么能做出史上最牛PPT — <strong>36氪</strong></li>
-<li>🔹 1. 本周看什么 | 最近值得一看的 8 部作品 — <strong>少数派</strong></li>
+<li>🔹 1. 8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布 — <strong>36氪</strong></li>
+<li>🔹 1. 「黑五」值得买：不容错过的数码硬件优惠 — <strong>少数派</strong></li>
 <li>🔹 1. 10个看人极准的细节 — <strong>虎嗅网</strong></li>
-<li>🔹 1. 演奏这种烂锅一样的乐器最难做到的事：让它难听 — <strong>果壳</strong></li>
-<li>🔹 1. 2026 年 11 月汽车销量 / 交付汇总（持续更新）：赛力斯集团 27017 辆，同比下降 53.51% — <strong>IT之家</strong></li>
-<li>🔹 1. 影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机 — <strong>爱范儿</strong></li>
+<li>🔹 1. 婚礼上打抗衰针，氧舱要镶满钻，印度婆罗门的续命游戏有多魔幻？ — <strong>果壳</strong></li>
+<li>🔹 1. 股神巴菲特去世，享年 96 岁 — <strong>IT之家</strong></li>
+<li>🔹 1. 以前修图靠手艺，现在还能靠小艺？ — <strong>爱范儿</strong></li>
 <li>🔹 1. 为何太阳系所有行星都在同一平面上旋转？ — <strong>科普中国网</strong></li>
-<li>🔹 1. 社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧 — <strong>少数派</strong></li>
-<li>🔹 1. 苹果宣布推出五款新的(RED) 产品：AirPods Max 2 领衔 — <strong>威锋网</strong></li>
-<li>🔹 1. 在手机上做 AI 视频，LibTV APP 真让我玩爽了 — <strong>极客公园</strong></li>
+<li>🔹 1. 一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框 — <strong>少数派</strong></li>
+<li>🔹 1. 巴菲特去世 库克和特努斯在社交媒体帖子中向其致敬 — <strong>威锋网</strong></li>
+<li>🔹 1. 鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者 — <strong>极客公园</strong></li>
 <li>🔹 1. 周大福周生生老庙金饰集体上涨8-10元左右 — <strong>36氪</strong></li>
-<li>🔹 1. 强生计划到 2029 年向美国制造业及研发领域投资 550 亿美元 — <strong>Readhub</strong></li>
-<li>🔹 2. 8点1氪丨特朗普称英伟达将发布全新芯片；人类史上规模最大并购交易，有望年底敲定；美国科技巨头3倍工资抢电工 — <strong>36氪</strong></li>
-<li>🔹 2. 「黑五」值得买：不容错过的 App 和服务优惠 — <strong>少数派</strong></li>
-<li>🔹 2. B站盈利的代价 — <strong>虎嗅网</strong></li>
-<li>🔹 2. 数学已被 AI 攻陷，物理学还能撑多久？ — <strong>果壳</strong></li>
-<li>🔹 2. 苹果推出 5 款（RED）特别版新品：含 AirPods Max 2、Apple Watch Series 12 等 — <strong>IT之家</strong></li>
-<li>🔹 2. 实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作 — <strong>爱范儿</strong></li>
+<li>🔹 1. 短剧行业收益下滑 爆款收益从 3000 万跌至约 300 万 — <strong>Readhub</strong></li>
+<li>🔹 2. 巴菲特逝世，两万字长文深度回顾股神的传奇人生 — <strong>36氪</strong></li>
+<li>🔹 2. 本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限 — <strong>少数派</strong></li>
+<li>🔹 2. 一代人有一代人的文化垃圾 — <strong>虎嗅网</strong></li>
+<li>🔹 2. 46岁方力申破吉尼斯纪录，我现在开始练来得及吗？ — <strong>果壳</strong></li>
+<li>🔹 2. 英伟达 CEO 黄仁勋经受近 12 小时美国闭门听证，在安保人员护送下沉默离场 — <strong>IT之家</strong></li>
+<li>🔹 2. 密码学要完了，你的密码也要完了｜附防范指南 — <strong>爱范儿</strong></li>
 <li>🔹 2. 我国学者揭示早期宇宙星际间重元素起源之谜 — <strong>科普中国网</strong></li>
-<li>🔹 2. 往返日本数次，这是我的东京购物地图 — <strong>少数派</strong></li>
-<li>🔹 2. HomePod mini 2 已经在最新的测试版系统中支持 Siri AI — <strong>威锋网</strong></li>
-<li>🔹 2. Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速 — <strong>极客公园</strong></li>
+<li>🔹 2. 入门到精通：从今天开始成为感冒专家 — <strong>少数派</strong></li>
+<li>🔹 2. iPhone 20 周年纪念版机型恐难以实现真正“无边框”设计 — <strong>威锋网</strong></li>
+<li>🔹 2. 机器人开始求签了，年轻人还想让它干点什么？ — <strong>极客公园</strong></li>
 <li>🔹 2. 马斯克称硬件制造除中国外无对手，将用火箭技术造数据中心 — <strong>36氪</strong></li>
-<li>🔹 2. 泰坦军团推出 27 英寸电竞屏 345Hz 搭配 Mini LED 背光 — <strong>Readhub</strong></li>
-<li>🔹 3. 一大批程序员，正在被AI挤下牌桌 — <strong>36氪</strong></li>
-<li>🔹 3. App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具 — <strong>少数派</strong></li>
-<li>🔹 3. 我发现，真正的高手都很会闲聊 — <strong>虎嗅网</strong></li>
-<li>🔹 3. 你吃的牛肉丸，是鸡脖子做的 — <strong>果壳</strong></li>
-<li>🔹 3. 小米 18 Fold 手机全版本涨价 1000 元，起售价升至 11999 元 — <strong>IT之家</strong></li>
-<li>🔹 3. 后 AI 时代，创造力即生产力 — <strong>爱范儿</strong></li>
+<li>🔹 2. 理想汽车右舵旗舰 MEGA 定于 12 月 9 日香港上市 — <strong>Readhub</strong></li>
+<li>🔹 3. 独家｜字节剪映系换帅：支颖出任负责人，张楠卸任 — <strong>36氪</strong></li>
+<li>🔹 3. 本周看什么 | 最近值得一看的 8 部作品 — <strong>少数派</strong></li>
+<li>🔹 3. 文科最体面的职业，劝退中国年轻人 — <strong>虎嗅网</strong></li>
+<li>🔹 3. 中餐申遗成功！为什么中国名菜这么多，申遗却不能报菜名？ — <strong>果壳</strong></li>
+<li>🔹 3. 历史性突破！联合国开发计划署宣布中国首次迈入极高人类发展水平 — <strong>IT之家</strong></li>
+<li>🔹 3. 这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志 — <strong>爱范儿</strong></li>
 <li>🔹 3. 比“胖五”更能扛！我国新一代载人运载火箭要来了 — <strong>科普中国网</strong></li>
-<li>🔹 3. 怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA — <strong>少数派</strong></li>
-<li>🔹 3. GTA 6 理论上已能在搭载 Apple 芯片的 Mac 电脑上运行 — <strong>威锋网</strong></li>
-<li>🔹 3. 与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道 — <strong>极客公园</strong></li>
+<li>🔹 3. 久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验 — <strong>少数派</strong></li>
+<li>🔹 3. 苹果宣布推出五款新的(RED) 产品：AirPods Max 2 领衔 — <strong>威锋网</strong></li>
+<li>🔹 3. 英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道 — <strong>极客公园</strong></li>
 <li>🔹 3. 微盟WAI升级为"微盟星元"，开启AI原生经营系统内测 — <strong>36氪</strong></li>
-<li>🔹 3. Binance 黑客地址集群再次异动，转移约 5573 万美元资产 — <strong>Readhub</strong></li>
-<li>🔹 4. 密码学要完了，你的密码也要完了 — <strong>36氪</strong></li>
-<li>🔹 4. 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图 — <strong>少数派</strong></li>
-<li>🔹 4. 朋友圈进入集体大失声时代 — <strong>虎嗅网</strong></li>
-<li>🔹 4. 满脸姨母笑，青稚和白小纯终于学会怎么道歉了 — <strong>果壳</strong></li>
-<li>🔹 4. 黄仁勋风波后，消息称英伟达正考虑对其董事会进行“全面改革” — <strong>IT之家</strong></li>
-<li>🔹 4. 逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」 — <strong>爱范儿</strong></li>
+<li>🔹 3. Lischyna 推出无镜头 iPhone，起售价约 2.8 万元 — <strong>Readhub</strong></li>
+<li>🔹 4. 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌 — <strong>36氪</strong></li>
+<li>🔹 4. 「黑五」值得买：不容错过的 App 和服务优惠 — <strong>少数派</strong></li>
+<li>🔹 4. 冯骥的8000字长文：他说对了最难说对的地方，但下一段不归他写 — <strong>虎嗅网</strong></li>
+<li>🔹 4. 别只看机器人跳舞！场景才是具身智能破局点 — <strong>果壳</strong></li>
+<li>🔹 4. 演员迈克尔 · 凯恩去世：享年 93 岁，曾出演《蝙蝠侠》三部曲、《盗梦空间》、《星际穿越》等 — <strong>IT之家</strong></li>
+<li>🔹 4. 阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」 — <strong>爱范儿</strong></li>
 <li>🔹 4. 5G演进已开始，6G研究正进行 — <strong>科普中国网</strong></li>
-<li>🔹 4. 派早报：英伟达扩大国家安全与出口管制合规措施等 — <strong>少数派</strong></li>
-<li>🔹 4. (PRODUCT)RED 版 HomePod mini 2 已在正式发布前被曝光 — <strong>威锋网</strong></li>
-<li>🔹 4. 腾讯想对豆包，再来一次「偷袭珍珠港」 — <strong>极客公园</strong></li>
+<li>🔹 4. 派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等 — <strong>少数派</strong></li>
+<li>🔹 4. HomePod mini 2 已经在最新的测试版系统中支持 Siri AI — <strong>威锋网</strong></li>
+<li>🔹 4. 1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线 — <strong>极客公园</strong></li>
 <li>🔹 4. 早期项目 | 从智能喂养切入，一家创业公司想搭建母婴AI生态 — <strong>36氪</strong></li>
-<li>🔹 4. 嘉和美康：因涉嫌信息披露违法违规被证监会立案 — <strong>Readhub</strong></li>
-<li>🔹 5. 再见了 Cursor，AI 创业的草莽时代结束了 — <strong>36氪</strong></li>
-<li>🔹 5. 翻开 2027， 值得入手的新年日历推荐 — <strong>少数派</strong></li>
-<li>🔹 5. 文科最体面的职业，劝退中国年轻人 — <strong>虎嗅网</strong></li>
-<li>🔹 5. 医生说了她不信，AI说了她才听：一位72岁老人的康复故事 — <strong>果壳</strong></li>
-<li>🔹 5. 小米 YU7 十二月购车权益公布，YU7 GT 明年起售价上调至 40.99 万元 — <strong>IT之家</strong></li>
-<li>🔹 5. 告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？ — <strong>爱范儿</strong></li>
+<li>🔹 4. AWS 携手 Anthropic 推出 Claude 托管智能体服务 — <strong>Readhub</strong></li>
+<li>🔹 5. 刚刚，OpenAI全新GPT-6.2登场 — <strong>36氪</strong></li>
+<li>🔹 5. App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具 — <strong>少数派</strong></li>
+<li>🔹 5. 农行这么强，“亲儿子”怎么垫底了？ — <strong>虎嗅网</strong></li>
+<li>🔹 5. 演奏这种烂锅一样的乐器最难做到的事：让它难听 — <strong>果壳</strong></li>
+<li>🔹 5. 英伟达黄仁勋首次公开承认有多起婚外情 — <strong>IT之家</strong></li>
+<li>🔹 5. 骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了 — <strong>爱范儿</strong></li>
 <li>🔹 5. “早期暗能量”或让宇宙年轻10亿岁 — <strong>科普中国网</strong></li>
-<li>🔹 5. 2026 年第三季度美国智能手机市场 苹果市场份额提升 — <strong>威锋网</strong></li>
-<li>🔹 5. GLM-5.4 实测：Loop 给大模型带来了什么 — <strong>极客公园</strong></li>
+<li>🔹 5. 社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧 — <strong>少数派</strong></li>
+<li>🔹 5. GTA 6 理论上已能在搭载 Apple 芯片的 Mac 电脑上运行 — <strong>威锋网</strong></li>
+<li>🔹 5. 互相猜忌的硅谷，又一起给 AI「自进化」喊刹车 — <strong>极客公园</strong></li>
 <li>🔹 5. 宇树科技开启科创板IPO初步询价，市场预估IPO市值或将超400亿元 — <strong>36氪</strong></li>
-<li>🔹 5. 中建五局：中标张雪机车年产 50 万辆摩托车研发生产基地项目 — <strong>Readhub</strong></li>
-<li>🔹 6. 刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了 — <strong>36氪</strong></li>
+<li>🔹 5. 谷歌推出 Gemini 4 Live 和 Gemini 4 实时翻译 — <strong>Readhub</strong></li>
 </ul>
 
 ---
@@ -85,46 +85,46 @@
 | 虎嗅网 | 15 |
 | IT之家 | 12 |
 | 果壳 | 10 |
-| 爱范儿 | 9 |
+| 爱范儿 | 10 |
 | 科普中国网 | 6 |
 
 ---
 
 ## 📰 完整列表
 
-### 1. Claude连生图模型都没有，为什么能做出史上最牛PPT
+### 1. 8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092158962008584)
+- 🔗 [原文链接](https://www.36kr.com/p/4094325003567625)
 
-### 1. 本周看什么 | 最近值得一看的 8 部作品
+### 1. 「黑五」值得买：不容错过的数码硬件优惠
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119658)
-- 📎 少数派编辑部
+- 🔗 [原文链接](https://sspai.com/post/119651)
+- 📎 化学心情下2
 
 ### 1. 10个看人极准的细节
 
 - 🏷️ 来源：虎嗅网
 - 🔗 [原文链接](https://www.huxiu.com/article/4908518.html)
-- 📎 57.8万
+- 📎 62.3万
 
-### 1. 演奏这种烂锅一样的乐器最难做到的事：让它难听
+### 1. 婚礼上打抗衰针，氧舱要镶满钻，印度婆罗门的续命游戏有多魔幻？
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470841/)
+- 🔗 [原文链接](https://www.guokr.com/article/470850/)
 
-### 1. 2026 年 11 月汽车销量 / 交付汇总（持续更新）：赛力斯集团 27017 辆，同比下降 53.51%
+### 1. 股神巴菲特去世，享年 96 岁
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034800.htm)
-- 📎 272评
+- 🔗 [原文链接](https://m.ithome.com/html/1035390.htm)
+- 📎 310评
 
-### 1. 影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机
+### 1. 以前修图靠手艺，现在还能靠小艺？
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696169)
-- 📎 产品
+- 🔗 [原文链接](https://www.ifanr.com/1697741)
+- 📎 公司
 
 ### 1. 为何太阳系所有行星都在同一平面上旋转？
 
@@ -132,66 +132,66 @@
 - 🔗 [原文链接](https://www.kepuchina.cn/more/202109/t20210929_3056404.shtml)
 - 📎 新浪科技
 
-### 1. 社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧
+### 1. 一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119862)
-- 📎 Matrix机器人
+- 🔗 [原文链接](https://sspai.com/post/119918)
+- 📎 克莱德
 
-### 1. 苹果宣布推出五款新的(RED) 产品：AirPods Max 2 领衔
+### 1. 巴菲特去世 库克和特努斯在社交媒体帖子中向其致敬
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13963213)
-- 📎 30
+- 🔗 [原文链接](https://www.feng.com/post/13963303)
+- 📎 98
 
-### 1. 在手机上做 AI 视频，LibTV APP 真让我玩爽了
+### 1. 鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374751)
+- 🔗 [原文链接](http://www.geekpark.net/news/374815)
 
 ### 1. 周大福周生生老庙金饰集体上涨8-10元左右
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926062342896005?f=rss)
 
-### 1. 强生计划到 2029 年向美国制造业及研发领域投资 550 亿美元
+### 1. 短剧行业收益下滑 爆款收益从 3000 万跌至约 300 万
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVVhq0pcOW)
+- 🔗 [原文链接](https://readhub.cn/topic/8yVllPVjw30)
 
-### 2. 8点1氪丨特朗普称英伟达将发布全新芯片；人类史上规模最大并购交易，有望年底敲定；美国科技巨头3倍工资抢电工
+### 2. 巴菲特逝世，两万字长文深度回顾股神的传奇人生
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092914968298246)
+- 🔗 [原文链接](https://www.36kr.com/p/4094321027351299)
 
-### 2. 「黑五」值得买：不容错过的 App 和服务优惠
+### 2. 本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119601)
-- 📎 化学心情下2
+- 🔗 [原文链接](https://sspai.com/post/119686)
+- 📎 板斧
 
-### 2. B站盈利的代价
+### 2. 一代人有一代人的文化垃圾
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908174.html)
-- 📎 50.5万
+- 🔗 [原文链接](https://www.huxiu.com/article/4908688.html)
+- 📎 52.4万
 
-### 2. 数学已被 AI 攻陷，物理学还能撑多久？
+### 2. 46岁方力申破吉尼斯纪录，我现在开始练来得及吗？
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470832/)
+- 🔗 [原文链接](https://www.guokr.com/article/470847/)
 
-### 2. 苹果推出 5 款（RED）特别版新品：含 AirPods Max 2、Apple Watch Series 12 等
+### 2. 英伟达 CEO 黄仁勋经受近 12 小时美国闭门听证，在安保人员护送下沉默离场
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034715.htm)
-- 📎 99评
+- 🔗 [原文链接](https://m.ithome.com/html/1035634.htm)
+- 📎 127评
 
-### 2. 实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作
+### 2. 密码学要完了，你的密码也要完了｜附防范指南
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1697071)
-- 📎 公司
+- 🔗 [原文链接](https://www.ifanr.com/1697692)
+- 📎 生活
 
 ### 2. 我国学者揭示早期宇宙星际间重元素起源之谜
 
@@ -199,65 +199,65 @@
 - 🔗 [原文链接](https://www.kepuchina.cn/more/202109/t20210929_3056402.shtml)
 - 📎 中国科学报
 
-### 2. 往返日本数次，这是我的东京购物地图
+### 2. 入门到精通：从今天开始成为感冒专家
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119848)
-- 📎 程天冲
+- 🔗 [原文链接](https://sspai.com/post/84574)
+- 📎 叁思Santh
 
-### 2. HomePod mini 2 已经在最新的测试版系统中支持 Siri AI
+### 2. iPhone 20 周年纪念版机型恐难以实现真正“无边框”设计
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13963206)
-- 📎 30
+- 🔗 [原文链接](https://www.feng.com/post/13963302)
+- 📎 150
 
-### 2. Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速
+### 2. 机器人开始求签了，年轻人还想让它干点什么？
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374731)
+- 🔗 [原文链接](http://www.geekpark.net/news/374784)
 
 ### 2. 马斯克称硬件制造除中国外无对手，将用火箭技术造数据中心
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926058785994880?f=rss)
 
-### 2. 泰坦军团推出 27 英寸电竞屏 345Hz 搭配 Mini LED 背光
+### 2. 理想汽车右舵旗舰 MEGA 定于 12 月 9 日香港上市
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVKGl3jUpx)
+- 🔗 [原文链接](https://readhub.cn/topic/8yXQJf5EH84)
 
-### 3. 一大批程序员，正在被AI挤下牌桌
+### 3. 独家｜字节剪映系换帅：支颖出任负责人，张楠卸任
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4093141346484997)
+- 🔗 [原文链接](https://www.36kr.com/p/4094470921847554)
 
-### 3. App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具
+### 3. 本周看什么 | 最近值得一看的 8 部作品
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/116773)
-- 📎 爱拼安小匠
+- 🔗 [原文链接](https://sspai.com/post/119658)
+- 📎 少数派编辑部
 
-### 3. 我发现，真正的高手都很会闲聊
+### 3. 文科最体面的职业，劝退中国年轻人
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908203.html)
-- 📎 48.2万
+- 🔗 [原文链接](https://www.huxiu.com/article/4908607.html)
+- 📎 45.5万
 
-### 3. 你吃的牛肉丸，是鸡脖子做的
+### 3. 中餐申遗成功！为什么中国名菜这么多，申遗却不能报菜名？
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470831/)
+- 🔗 [原文链接](https://www.guokr.com/article/470846/)
 
-### 3. 小米 18 Fold 手机全版本涨价 1000 元，起售价升至 11999 元
+### 3. 历史性突破！联合国开发计划署宣布中国首次迈入极高人类发展水平
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034795.htm)
-- 📎 390评
+- 🔗 [原文链接](https://m.ithome.com/html/1035456.htm)
+- 📎 217评
 
-### 3. 后 AI 时代，创造力即生产力
+### 3. 这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1697035)
+- 🔗 [原文链接](https://www.ifanr.com/1697668)
 - 📎 产品
 
 ### 3. 比“胖五”更能扛！我国新一代载人运载火箭要来了
@@ -266,66 +266,66 @@
 - 🔗 [原文链接](https://www.kepuchina.cn/more/202109/t20210929_3056400.shtml)
 - 📎 科技日报
 
-### 3. 怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA
+### 3. 久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119006)
-- 📎 随便好啦
+- 🔗 [原文链接](https://sspai.com/post/119867)
+- 📎 ElijahLee
 
-### 3. GTA 6 理论上已能在搭载 Apple 芯片的 Mac 电脑上运行
+### 3. 苹果宣布推出五款新的(RED) 产品：AirPods Max 2 领衔
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13963018)
-- 📎 2590
+- 🔗 [原文链接](https://www.feng.com/post/13963213)
+- 📎 1312
 
-### 3. 与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道
+### 3. 英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374705)
+- 🔗 [原文链接](http://www.geekpark.net/news/374758)
 
 ### 3. 微盟WAI升级为"微盟星元"，开启AI原生经营系统内测
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926051415161218?f=rss)
 
-### 3. Binance 黑客地址集群再次异动，转移约 5573 万美元资产
+### 3. Lischyna 推出无镜头 iPhone，起售价约 2.8 万元
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVPbt21vw0)
+- 🔗 [原文链接](https://readhub.cn/topic/8yXLKsrCr9U)
 
-### 4. 密码学要完了，你的密码也要完了
+### 4. 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092264972501760)
+- 🔗 [原文链接](https://www.36kr.com/p/4094282029515267)
 
-### 4. 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图
+### 4. 「黑五」值得买：不容错过的 App 和服务优惠
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119563)
-- 📎 胡拉图说
+- 🔗 [原文链接](https://sspai.com/post/119601)
+- 📎 化学心情下2
 
-### 4. 朋友圈进入集体大失声时代
+### 4. 冯骥的8000字长文：他说对了最难说对的地方，但下一段不归他写
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908188.html)
-- 📎 47.4万
+- 🔗 [原文链接](https://www.huxiu.com/article/4909142.html)
+- 📎 43.2万
 
-### 4. 满脸姨母笑，青稚和白小纯终于学会怎么道歉了
+### 4. 别只看机器人跳舞！场景才是具身智能破局点
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470829/)
+- 🔗 [原文链接](https://www.guokr.com/article/470843/)
 
-### 4. 黄仁勋风波后，消息称英伟达正考虑对其董事会进行“全面改革”
+### 4. 演员迈克尔 · 凯恩去世：享年 93 岁，曾出演《蝙蝠侠》三部曲、《盗梦空间》、《星际穿越》等
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034761.htm)
-- 📎 64评
+- 🔗 [原文链接](https://m.ithome.com/html/1035418.htm)
+- 📎 81评
 
-### 4. 逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」
+### 4. 阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696879)
-- 📎 爱范儿
+- 🔗 [原文链接](https://www.ifanr.com/1697546)
+- 📎 AIGC
 
 ### 4. 5G演进已开始，6G研究正进行
 
@@ -333,65 +333,65 @@
 - 🔗 [原文链接](https://www.kepuchina.cn/more/202109/t20210928_3054565.shtml)
 - 📎 光明日报
 
-### 4. 派早报：英伟达扩大国家安全与出口管制合规措施等
+### 4. 派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119840)
+- 🔗 [原文链接](https://sspai.com/post/119902)
 - 📎 少数派编辑部
 
-### 4. (PRODUCT)RED 版 HomePod mini 2 已在正式发布前被曝光
+### 4. HomePod mini 2 已经在最新的测试版系统中支持 Siri AI
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13963017)
-- 📎 1092
+- 🔗 [原文链接](https://www.feng.com/post/13963206)
+- 📎 678
 
-### 4. 腾讯想对豆包，再来一次「偷袭珍珠港」
+### 4. 1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374702)
+- 🔗 [原文链接](http://www.geekpark.net/news/374753)
 
 ### 4. 早期项目 | 从智能喂养切入，一家创业公司想搭建母婴AI生态
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/p/3926013599086727?f=rss)
 
-### 4. 嘉和美康：因涉嫌信息披露违法违规被证监会立案
+### 4. AWS 携手 Anthropic 推出 Claude 托管智能体服务
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVVhOIxFC0)
+- 🔗 [原文链接](https://readhub.cn/topic/8yXJDF3lW0w)
 
-### 5. 再见了 Cursor，AI 创业的草莽时代结束了
+### 5. 刚刚，OpenAI全新GPT-6.2登场
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092896745882120)
+- 🔗 [原文链接](https://www.36kr.com/p/4094426618839554)
 
-### 5. 翻开 2027， 值得入手的新年日历推荐
+### 5. App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119264)
-- 📎 ElijahLee
+- 🔗 [原文链接](https://sspai.com/post/116773)
+- 📎 爱拼安小匠
 
-### 5. 文科最体面的职业，劝退中国年轻人
+### 5. 农行这么强，“亲儿子”怎么垫底了？
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908607.html)
-- 📎 43.0万
+- 🔗 [原文链接](https://www.huxiu.com/article/4908686.html)
+- 📎 40.7万
 
-### 5. 医生说了她不信，AI说了她才听：一位72岁老人的康复故事
+### 5. 演奏这种烂锅一样的乐器最难做到的事：让它难听
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470821/)
+- 🔗 [原文链接](https://www.guokr.com/article/470841/)
 
-### 5. 小米 YU7 十二月购车权益公布，YU7 GT 明年起售价上调至 40.99 万元
+### 5. 英伟达黄仁勋首次公开承认有多起婚外情
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034832.htm)
-- 📎 120评
+- 🔗 [原文链接](https://m.ithome.com/html/1035644.htm)
+- 📎 97评
 
-### 5. 告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？
+### 5. 骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696832)
+- 🔗 [原文链接](https://www.ifanr.com/1697383)
 - 📎 公司
 
 ### 5. “早期暗能量”或让宇宙年轻10亿岁
@@ -400,60 +400,66 @@
 - 🔗 [原文链接](https://www.kepuchina.cn/more/202109/t20210928_3054506.shtml)
 - 📎 科技日报
 
-### 5. 2026 年第三季度美国智能手机市场 苹果市场份额提升
+### 5. 社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧
+
+- 🏷️ 来源：少数派
+- 🔗 [原文链接](https://sspai.com/post/119862)
+- 📎 Matrix机器人
+
+### 5. GTA 6 理论上已能在搭载 Apple 芯片的 Mac 电脑上运行
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962925)
-- 📎 1686
+- 🔗 [原文链接](https://www.feng.com/post/13963018)
+- 📎 3304
 
-### 5. GLM-5.4 实测：Loop 给大模型带来了什么
+### 5. 互相猜忌的硅谷，又一起给 AI「自进化」喊刹车
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374703)
+- 🔗 [原文链接](http://www.geekpark.net/news/374752)
 
 ### 5. 宇树科技开启科创板IPO初步询价，市场预估IPO市值或将超400亿元
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926038167877767?f=rss)
 
-### 5. 中建五局：中标张雪机车年产 50 万辆摩托车研发生产基地项目
+### 5. 谷歌推出 Gemini 4 Live 和 Gemini 4 实时翻译
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVUGvsKjXJ)
+- 🔗 [原文链接](https://readhub.cn/topic/8yXXRsk9vt1)
 
-### 6. 刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了
+### 6. 首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092831969886723)
+- 🔗 [原文链接](https://www.36kr.com/p/4094580094468614)
 
-### 6. App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你
+### 6. 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119310)
-- 📎 宛潼
+- 🔗 [原文链接](https://sspai.com/post/119563)
+- 📎 胡拉图说
 
-### 6. 农行这么强，“亲儿子”怎么垫底了？
+### 6. 两个女性，一个25岁，一个31岁，都从事那种行业
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908686.html)
-- 📎 39.6万
+- 🔗 [原文链接](https://www.huxiu.com/article/4909724.html)
+- 📎 40.4万
 
-### 6. 如果身上没有这个特征，非常建议你不要开快车
+### 6. 数学已被 AI 攻陷，物理学还能撑多久？
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470820/)
+- 🔗 [原文链接](https://www.guokr.com/article/470832/)
 
-### 6. 6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售
+### 6. 英伟达黄仁勋“皮衣刀客”形象生变，改穿“老干部”风格夹克
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034752.htm)
-- 📎 277评
+- 🔗 [原文链接](https://m.ithome.com/html/1035653.htm)
+- 📎 93评
 
-### 6. 突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时
+### 6. 保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696846)
-- 📎 公司
+- 🔗 [原文链接](https://www.ifanr.com/1697178)
+- 📎 董车会
 
 ### 6. 5G、大数据、人工智能，看看现代交通的创新元素
 
@@ -461,305 +467,299 @@
 - 🔗 [原文链接](https://www.kepuchina.cn/more/202109/t20210928_3054505.shtml)
 - 📎 新华网
 
-### 6. 秋冬的甜与糯：南瓜和栗子的 13 道食谱
+### 6. 往返日本数次，这是我的东京购物地图
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119153)
-- 📎 潘誉晗
+- 🔗 [原文链接](https://sspai.com/post/119848)
+- 📎 程天冲
 
-### 6. 尽管面临持续技术挑战 苹果仍在开发一款大型可折叠 iPad
+### 6. (PRODUCT)RED 版 HomePod mini 2 已在正式发布前被曝光
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962830)
-- 📎 2240
+- 🔗 [原文链接](https://www.feng.com/post/13963017)
+- 📎 1528
 
-### 6. 体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新
+### 6. 在手机上做 AI 视频，LibTV APP 真让我玩爽了
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374701)
+- 🔗 [原文链接](http://www.geekpark.net/news/374751)
 
 ### 6. 小米申请注册澎程N70商标
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926029000013956?f=rss)
 
-### 6. 莲花控股：新签服务器租赁合同尚未对营收产生重大影响
+### 6. 巴拿马运河或将下调船舶通行量
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVTxEn6kPq)
+- 🔗 [原文链接](https://readhub.cn/topic/8yXXRvuaLtg)
 
-### 7. 硅谷刚跑出一个140亿独角兽，腾讯字节就把它做成了免费功能
+### 7. 张楠退场，字节“换血”抗焦虑
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092277001066371)
+- 🔗 [原文链接](https://www.36kr.com/p/4094560308740871)
 
-### 7. 社区速递 167｜迪卡侬折叠车、静电白板贴与跨系统设备协同
+### 7. 翻开 2027， 值得入手的新年日历推荐
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119492)
-- 📎 Matrix机器人
+- 🔗 [原文链接](https://sspai.com/post/119264)
+- 📎 ElijahLee
 
-### 7. 一代人有一代人的文化垃圾
+### 7. 00后做世界模型，还没毕业已拿到百亿估值
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908688.html)
-- 📎 47.4万
+- 🔗 [原文链接](https://www.huxiu.com/article/4905426.html)
+- 📎 37.8万
 
-### 7. 公园里捞出的东西，越来越离谱了……
+### 7. 你吃的牛肉丸，是鸡脖子做的
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470819/)
+- 🔗 [原文链接](https://www.guokr.com/article/470831/)
 
-### 7. 消息称 2027 年国补将调整：家电 / 数码类消费品以旧换新补贴今年底结束，明年不再有
+### 7. 补齐解锁遗憾：曝某 2027 年度旗舰机评估「微阔屏」，支持 3D 人脸，预计归属华为 Mate 100 系列
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1035019.htm)
-- 📎 154评
+- 🔗 [原文链接](https://m.ithome.com/html/1035438.htm)
+- 📎 259评
 
-### 7. 48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会
+### 7. 「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696839)
-- 📎 爱范儿
+- 🔗 [原文链接](https://www.ifanr.com/1697143)
+- 📎 人物
 
-### 7. 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？
+### 7. 怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119669)
-- 📎 玉树芝兰
+- 🔗 [原文链接](https://sspai.com/post/119006)
+- 📎 随便好啦
 
-### 7. 苹果可能会推出采用陶瓷材质的限量版“iPhone 20 Pro”
+### 7. 2026 年第三季度美国智能手机市场 苹果市场份额提升
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962828)
-- 📎 2521
+- 🔗 [原文链接](https://www.feng.com/post/13962925)
+- 📎 2122
 
-### 7. 全世界的密码学专家，被 AI 吓「应激」了
+### 7. Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374698)
+- 🔗 [原文链接](http://www.geekpark.net/news/374731)
 
 ### 7. 韩国检方调查石化企业涉嫌价格串通，LG化学等7家公司遭搜查
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926018347595906?f=rss)
 
-### 7. 比亚迪 11 月新能源汽车销量 50.02 万辆
+### 7. 华为鸿蒙海外宣传片上线 相关设备总量突破 1 亿台
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVTuWBf5DY)
+- 🔗 [原文链接](https://readhub.cn/topic/8yXCjffFOSN)
 
-### 8. 腾讯推出Chatterfly：为何单独做一款语音助手？
+### 8. 刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了
 
 - 🏷️ 来源：36氪
-- 🔗 [原文链接](https://www.36kr.com/p/4092456360837892)
+- 🔗 [原文链接](https://www.36kr.com/p/4094510422278664)
 
-### 8. [限时特惠] 从构思到完稿，让长文写作更有条理：妙笔
+### 8. App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119035)
-- 📎 Vanilla
+- 🔗 [原文链接](https://sspai.com/post/119310)
+- 📎 宛潼
 
-### 8. 冯骥的8000字长文：他说对了最难说对的地方，但下一段不归他写
+### 8. 一个简单但非常顶级的社交原则
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4909142.html)
-- 📎 40.8万
+- 🔗 [原文链接](https://www.huxiu.com/article/4909709.html)
+- 📎 35.8万
 
-### 8. 听劝！电饭煲出现这个情况，真会影响健康，赶紧换！
+### 8. 满脸姨母笑，青稚和白小纯终于学会怎么道歉了
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470818/)
+- 🔗 [原文链接](https://www.guokr.com/article/470829/)
 
-### 8. 十年换了近十次 CEO 后，传魏牌现任 CEO 赵永坡内部系统已无法搜到
+### 8. 破亿后的重奖：华为鸿蒙生态团队 61987 名员工获“大功连”，9356 名 OD 人员另发两月工资
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034843.htm)
-- 📎 107评
+- 🔗 [原文链接](https://m.ithome.com/html/1035812.htm)
+- 📎 201评
 
-### 8. 早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价
+### 8. 早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696015)
+- 🔗 [原文链接](https://www.ifanr.com/1697104)
 - 📎 早报
 
-### 8. 思维导图：要自己「画」，不要「读」别人的
-
-- 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119533)
-- 📎 Binich
-
-### 8. 全新的 MacBook Air 可能会在 2027 年末或 2028 年推出
+### 8. 尽管面临持续技术挑战 苹果仍在开发一款大型可折叠 iPad
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962739)
-- 📎 2711
+- 🔗 [原文链接](https://www.feng.com/post/13962830)
+- 📎 2699
 
-### 8. 一家百年美妆公司的科技长期主义
+### 8. 与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374687)
+- 🔗 [原文链接](http://www.geekpark.net/news/374705)
 
 ### 8. SpaceX拟建地面基础设施与卫星网络互补，向美国电信三巨头发起挑战
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926009821182086?f=rss)
 
-### 8. 英伟达美股盘前涨超 4% 与 SpaceX 合作推出太空计算平台
+### 8. 美国家长起诉谷歌 要求移除校园产品中的 Gemini
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVQ0pL1OvQ)
+- 🔗 [原文链接](https://readhub.cn/topic/8yWOMKY4mHt)
 
-### 9. 派评 | 近期值得关注的 App
+### 9. 社区速递 167｜迪卡侬折叠车、静电白板贴与跨系统设备协同
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119438)
-- 📎 少数派编辑部
+- 🔗 [原文链接](https://sspai.com/post/119492)
+- 📎 Matrix机器人
 
-### 9. 00后做世界模型，还没毕业已拿到百亿估值
+### 9. 6折具身老股，没人接
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4905426.html)
-- 📎 37.1万
+- 🔗 [原文链接](https://www.huxiu.com/article/4909288.html)
+- 📎 35.3万
 
-### 9. 为什么厉娜记得许飞告密，却不记得许飞给她写过歌？
+### 9. 医生说了她不信，AI说了她才听：一位72岁老人的康复故事
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470817/)
+- 🔗 [原文链接](https://www.guokr.com/article/470821/)
 
-### 9. 《GTA6》PC 移植版成功跑在 10 年前的 GTX 1060 显卡上，画质堪比罪恶都市
+### 9. 比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034948.htm)
-- 📎 36评
+- 🔗 [原文链接](https://m.ithome.com/html/1035621.htm)
+- 📎 103评
 
-### 9. 派早报：Anthropic 否认 Claude 故意破坏行为
+### 9. 影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机
+
+- 🏷️ 来源：爱范儿
+- 🔗 [原文链接](https://www.ifanr.com/1696169)
+- 📎 产品
+
+### 9. 秋冬的甜与糯：南瓜和栗子的 13 道食谱
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119766)
-- 📎 少数派编辑部
+- 🔗 [原文链接](https://sspai.com/post/119153)
+- 📎 潘誉晗
 
-### 9. 苹果因 iPhone 16 的 AI 功能宣传面临韩国监管机构审查
+### 9. 苹果可能会推出采用陶瓷材质的限量版“iPhone 20 Pro”
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962738)
-- 📎 2349
+- 🔗 [原文链接](https://www.feng.com/post/13962828)
+- 📎 2989
 
-### 9. 三十而立前夜, 广汽在广州车展交了一份怎样的答卷?
+### 9. 腾讯想对豆包，再来一次「偷袭珍珠港」
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374676)
+- 🔗 [原文链接](http://www.geekpark.net/news/374702)
 
 ### 9. 36氪首发 | 大疆前高管押注个人出行机器人，累计融资近亿美元
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/p/3926003098843272?f=rss)
 
-### 9. 奥来德：电子皮肤已签 4 家采购合同
+### 9. 沃兰特 VE25-100 完成有人驾驶五边飞行试飞
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVDT6Vm76a)
+- 🔗 [原文链接](https://readhub.cn/topic/8yX36whnaxj)
 
-### 10. 养鱼更省心，造景更自由：米家智能鱼缸 2 Pro 体验
+### 10. [限时特惠] 从构思到完稿，让长文写作更有条理：妙笔
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119023)
-- 📎 ElijahLee
+- 🔗 [原文链接](https://sspai.com/post/119035)
+- 📎 Vanilla
 
-### 10. 小米汽车，利润突然掉头
+### 10. 我终于发现了世界上最好的工作
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908133.html)
-- 📎 33.6万
+- 🔗 [原文链接](https://www.huxiu.com/article/4908804.html)
+- 📎 33.2万
 
-### 10. 你家里用的电，原来是“猫猫”送来的？
+### 10. 如果身上没有这个特征，非常建议你不要开快车
 
 - 🏷️ 来源：果壳
-- 🔗 [原文链接](https://www.guokr.com/article/470814/)
+- 🔗 [原文链接](https://www.guokr.com/article/470820/)
 
-### 10. 华为余承东、胖东来创始人于东来合照曝光，二人相邻而坐聚餐
+### 10. 手机今天也更新：华为 Mate 80 Pro Max 等机型确认将推 HarmonyOS 7.0.0.130 版本
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1035116.htm)
-- 📎 130评
+- 🔗 [原文链接](https://m.ithome.com/html/1035468.htm)
+- 📎 145评
 
-### 10. L3 级架构，是长期主义的起点
+### 10. 实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作
 
 - 🏷️ 来源：爱范儿
-- 🔗 [原文链接](https://www.ifanr.com/1696749)
-- 📎 董车会
+- 🔗 [原文链接](https://www.ifanr.com/1697071)
+- 📎 公司
 
-### 10. ArcZip：更关心「下一步」的解压工具
+### 10. 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119133)
-- 📎 Mac张
+- 🔗 [原文链接](https://sspai.com/post/119669)
+- 📎 玉树芝兰
 
-### 10. 苹果计划在 12 月 1 日发布四款 (Product)RED 产品
+### 10. 全新的 MacBook Air 可能会在 2027 年末或 2028 年推出
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962643)
-- 📎 3370
+- 🔗 [原文链接](https://www.feng.com/post/13962739)
+- 📎 3168
 
-### 10. A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来
+### 10. GLM-5.4 实测：Loop 给大模型带来了什么
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374635)
+- 🔗 [原文链接](http://www.geekpark.net/news/374703)
 
 ### 10. Qwen-Image-3.0上线千问AI平台
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926001579980936?f=rss)
 
-### 10. 安彩高科：拟 1.43 亿元出售高纯石英砂等资产，尚需股东会审议
+### 10. 兰博基尼 CEO 确认将新增高底盘插混 GT 跑车产品线
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVPcj02jOR)
+- 🔗 [原文链接](https://readhub.cn/topic/8yWQqeOg8bx)
 
-### 11. 写在动荡之后：漫步巴黎的寻常一日
+### 11. 派评 | 近期值得关注的 App
 
 - 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/119412)
-- 📎 中天与大瓶子
+- 🔗 [原文链接](https://sspai.com/post/119438)
+- 📎 少数派编辑部
 
-### 11. “转人工”、“转人工”、“给我转人工！”
+### 11. 我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界
 
 - 🏷️ 来源：虎嗅网
-- 🔗 [原文链接](https://www.huxiu.com/article/4908298.html)
-- 📎 33.8万
+- 🔗 [原文链接](https://www.huxiu.com/article/4909374.html)
+- 📎 31.3万
 
-### 11. 今日宜休 ISHO App 新增鸿蒙版，App Gallery 已上架
+### 11. 张雪机车投资 9 亿元新工厂将开工：网友评论想去做保洁，张雪回应月薪应该有四五千
 
 - 🏷️ 来源：IT之家
-- 🔗 [原文链接](https://m.ithome.com/html/1034720.htm)
-- 📎 62评
+- 🔗 [原文链接](https://m.ithome.com/html/1035559.htm)
+- 📎 175评
 
-### 11. iPhone Air 2 和 iPhone 18 的摄像头凸起部分将明显变厚
+### 11. 苹果因 iPhone 16 的 AI 功能宣传面临韩国监管机构审查
 
 - 🏷️ 来源：威锋网
-- 🔗 [原文链接](https://www.feng.com/post/13962642)
-- 📎 3387
+- 🔗 [原文链接](https://www.feng.com/post/13962738)
+- 📎 2753
 
-### 11. 谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元
+### 11. 体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新
 
 - 🏷️ 来源：极客公园
-- 🔗 [原文链接](http://www.geekpark.net/news/374627)
+- 🔗 [原文链接](http://www.geekpark.net/news/374701)
 
 ### 11. 沪深两市成交额突破1万亿元
 
 - 🏷️ 来源：36氪
 - 🔗 [原文链接](https://36kr.com/newsflashes/3926000559814784?f=rss)
 
-### 11. 东阳光：控股股东一致行动人拟增持 5 亿至 10 亿元股份
+### 11. 联合国粮农组织：全球农业生产率增速降至 60 年来最低水平
 
 - 🏷️ 来源：Readhub
-- 🔗 [原文链接](https://readhub.cn/topic/8yVSreMdSXo)
-
-### 12. 新手问号 | 用智能插座为旧款 Apple 设备设置「充电上限」
-
-- 🏷️ 来源：少数派
-- 🔗 [原文链接](https://sspai.com/post/118705)
-- 📎 化学心情下2
+- 🔗 [原文链接](https://readhub.cn/topic/8yXJB44eMwK)
 
 ---
 
