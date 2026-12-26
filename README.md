@@ -170,66 +170,66 @@
 <!-- TOPHUB_NEWS_START -->
 
 <ul>
-<li>🔹 1. 谷歌Antigravity，终于支持原生中文了 — <strong>36氪</strong></li>
-<li>🔹 1. 派评 | 近期值得关注的 App — <strong>少数派</strong></li>
+<li>🔹 1. 吴永辉离职，字节会迎来一场谷歌式逆袭吗？ — <strong>36氪</strong></li>
+<li>🔹 1. 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据 — <strong>少数派</strong></li>
 <li>🔹 1. 字节这步棋，赌大了 — <strong>虎嗅网</strong></li>
-<li>🔹 1. 姬十三 | 面向未来产业的科普，进入科技创新“第一公里” — <strong>果壳</strong></li>
-<li>🔹 1. 王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛 — <strong>IT之家</strong></li>
-<li>🔹 1. 早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨 — <strong>爱范儿</strong></li>
+<li>🔹 1. 复旦《自然》论文数据被质疑用随机数，破绽居然这么大！ — <strong>果壳</strong></li>
+<li>🔹 1. vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持 — <strong>IT之家</strong></li>
+<li>🔹 1. 早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻 — <strong>爱范儿</strong></li>
 <li>🔹 1. 为何太阳系所有行星都在同一平面上旋转？ — <strong>科普中国网</strong></li>
-<li>🔹 1. 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm — <strong>少数派</strong></li>
+<li>🔹 1. 本周看什么 | 最近值得一看的 10 部作品 — <strong>少数派</strong></li>
 <li>🔹 1. iPhone 18/18e 和 iPhone Air 2 机模新图片曝光 — <strong>威锋网</strong></li>
-<li>🔹 1. 29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道 — <strong>极客公园</strong></li>
-<li>🔹 1. 长亭科技变更为股份公司 — <strong>36氪</strong></li>
-<li>🔹 1. 比亚迪 T5 闪充轻卡登场 常温 8 分钟补能至七成 — <strong>Readhub</strong></li>
-<li>🔹 2. 都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相 — <strong>36氪</strong></li>
-<li>🔹 2. 一起盘算盘算，2026 到底哪家盘划算？ — <strong>少数派</strong></li>
+<li>🔹 1. 雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能 — <strong>极客公园</strong></li>
+<li>🔹 1. SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成 — <strong>36氪</strong></li>
+<li>🔹 1. 网络金融营销监管持续加码，两名财经大 V 被查处 — <strong>Readhub</strong></li>
+<li>🔹 2. 花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感 — <strong>36氪</strong></li>
+<li>🔹 2. App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔 — <strong>少数派</strong></li>
 <li>🔹 2. 尊界“刹车门”水落石出，懂车帝：“唉” — <strong>虎嗅网</strong></li>
-<li>🔹 2. OpenAI让17个AI去工作，结果它们办集体婚礼、接吻44次，还有了个女儿 — <strong>果壳</strong></li>
-<li>🔹 2. 查账人变“酒肉朋友”？普华永道 CEO 与黄仁勋同台豪饮威士忌引内部担忧 — <strong>IT之家</strong></li>
-<li>🔹 2. 2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢 — <strong>爱范儿</strong></li>
+<li>🔹 2. 她想直接试试“返老还童”或“人体冬眠”，来论证AI 生物学能否落地 — <strong>果壳</strong></li>
+<li>🔹 2. 小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划 — <strong>IT之家</strong></li>
+<li>🔹 2. 什么样的辅助驾驶，才值得付费？ — <strong>爱范儿</strong></li>
 <li>🔹 2. 我国学者揭示早期宇宙星际间重元素起源之谜 — <strong>科普中国网</strong></li>
-<li>🔹 2. 派早报：腾讯混元发布 Hy4.1 flash 模型等 — <strong>少数派</strong></li>
+<li>🔹 2. 城市漫步指南：如果在神户悠闲地「生活」一天 — <strong>少数派</strong></li>
 <li>🔹 2. 苹果此前在日本向用户提供天气预报时未持有相关许可 — <strong>威锋网</strong></li>
-<li>🔹 2. 有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程 — <strong>极客公园</strong></li>
-<li>🔹 2. 建元信托接手威马汽车旗下苏州零部件公司 — <strong>36氪</strong></li>
-<li>🔹 2. 海马云旗下 RunningHub 推出实时视频互动模型 RH-H3 Infinite — <strong>Readhub</strong></li>
-<li>🔹 3. OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼 — <strong>36氪</strong></li>
-<li>🔹 3. 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家 — <strong>少数派</strong></li>
+<li>🔹 2. 技术普惠如何接住老年人？拼多多重估平台服务 — <strong>极客公园</strong></li>
+<li>🔹 2. 腾达科技：对316产品进行价格上调 — <strong>36氪</strong></li>
+<li>🔹 2. 二维码内塞入语音合成模型 扫码后网页即可朗读文字 — <strong>Readhub</strong></li>
+<li>🔹 3. 买下850吨纸质书再销毁，AI巨头到底在争夺什么？ — <strong>36氪</strong></li>
+<li>🔹 3. 派评 | 近期值得关注的 App — <strong>少数派</strong></li>
 <li>🔹 3. 知识已死 — <strong>虎嗅网</strong></li>
-<li>🔹 3. 超级水果还是“水果刺客”，我自有分辨 — <strong>果壳</strong></li>
-<li>🔹 3. 越南启用人工智能“女警”机器人，协助民众办理行政手续 — <strong>IT之家</strong></li>
-<li>🔹 3. 我不再养虾了，因为所有 AI 都越来越像龙虾了 — <strong>爱范儿</strong></li>
+<li>🔹 3. 2026年了，居然还有治疗宫颈糜烂的医生，安的什么心？ — <strong>果壳</strong></li>
+<li>🔹 3. 每周 80 小时连轴转：24 岁 SpaceX 技术员病痛中绝望轻生，家属怒告马斯克旗下公司 — <strong>IT之家</strong></li>
+<li>🔹 3. 揭榜｜爱范儿 2026 明日产品榜单 Tomorrow's Product Awards 2026｜先锋榜单 — <strong>爱范儿</strong></li>
 <li>🔹 3. 比“胖五”更能扛！我国新一代载人运载火箭要来了 — <strong>科普中国网</strong></li>
-<li>🔹 3. 30 岁开始的养老计划，为了 80 岁还能独立拉屎 — <strong>少数派</strong></li>
+<li>🔹 3. 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm — <strong>少数派</strong></li>
 <li>🔹 3. 新版 Linux 测试版支持 MacBook Neo 及 M6 Mac — <strong>威锋网</strong></li>
-<li>🔹 3. 雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道 — <strong>极客公园</strong></li>
-<li>🔹 3. NAND闪存现货价格两周内下跌约20% — <strong>36氪</strong></li>
-<li>🔹 3. 马斯克谈中国电力结构：2026 年上半年煤电占比跌破五成 — <strong>Readhub</strong></li>
-<li>🔹 4. 8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高 — <strong>36氪</strong></li>
-<li>🔹 4. 从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点 — <strong>少数派</strong></li>
-<li>🔹 4. 第一性原理，是人生最大的捷径 — <strong>虎嗅网</strong></li>
-<li>🔹 4. 让不让修中国的343台光刻机，在等特朗普签字 — <strong>果壳</strong></li>
-<li>🔹 4. 今晚国内成品油价格降低：92 号汽油重回“7 元时代”，加满一箱油将少花 11 元左右 — <strong>IT之家</strong></li>
-<li>🔹 4. 在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了 — <strong>爱范儿</strong></li>
+<li>🔹 3. 29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道 — <strong>极客公园</strong></li>
+<li>🔹 3. 北京：支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效 — <strong>36氪</strong></li>
+<li>🔹 3. 国家数据局：2027 年将深入实施城市数字更新行动 — <strong>Readhub</strong></li>
+<li>🔹 4. 抖音越成功，小红书的朋友越多 — <strong>36氪</strong></li>
+<li>🔹 4. 回顾 2026 这一年，我的远程工作、开源与商业化 — <strong>少数派</strong></li>
+<li>🔹 4. 少卖了500万辆，2026车市的“痛苦之王” — <strong>虎嗅网</strong></li>
+<li>🔹 4. 能把花卖成“大白菜”的，只有云南了 — <strong>果壳</strong></li>
+<li>🔹 4. HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半 — <strong>IT之家</strong></li>
 <li>🔹 4. 5G演进已开始，6G研究正进行 — <strong>科普中国网</strong></li>
-<li>🔹 4. 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？ — <strong>少数派</strong></li>
+<li>🔹 4. 派早报：腾讯混元发布 Hy4.1 flash 模型等 — <strong>少数派</strong></li>
 <li>🔹 4. 苹果计划在标准版 iPhone 18 的背面采用薄片玻璃 — <strong>威锋网</strong></li>
-<li>🔹 4. 自变量发布椰仔，兑现具身大模型的硬件红利 — <strong>极客公园</strong></li>
-<li>🔹 4. 创业板指、深证成指均跌超1% — <strong>36氪</strong></li>
-<li>🔹 4. 软银旗下数据中心业务部门 SB Energy 据悉暂停 IPO 计划 — <strong>Readhub</strong></li>
-<li>🔹 5. 300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应 — <strong>36氪</strong></li>
-<li>🔹 5. 本周看什么 | 最近值得一看的 9 部作品 — <strong>少数派</strong></li>
-<li>🔹 5. 厌倦AI的欧美人，要给中国硬件老板清虚火 — <strong>虎嗅网</strong></li>
-<li>🔹 5. 爱鸟人狂喜，新版欧元纸币的主角是六只鸟！ — <strong>果壳</strong></li>
-<li>🔹 5. 2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件 — <strong>IT之家</strong></li>
-<li>🔹 5. 揭榜｜爱范儿 2026 明日产品榜单 Tomorrow's Product Awards 2026｜智能出行 — <strong>爱范儿</strong></li>
+<li>🔹 4. 有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程 — <strong>极客公园</strong></li>
+<li>🔹 4. 北京：推动北交所、新三板一体化改革发展，建强服务创新型中小企业主阵地 — <strong>36氪</strong></li>
+<li>🔹 4. 首批试点养老理财平稳收官，成立以来年化均超 2% — <strong>Readhub</strong></li>
+<li>🔹 5. 科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发 — <strong>36氪</strong></li>
+<li>🔹 5. 一起盘算盘算，2026 到底哪家盘划算？ — <strong>少数派</strong></li>
+<li>🔹 5. 第一性原理，是人生最大的捷径 — <strong>虎嗅网</strong></li>
+<li>🔹 5. 分娩镇痛全面纳入医保：60多年前就在研究，为啥普及这么慢？ — <strong>果壳</strong></li>
+<li>🔹 5. 黑苹果迈入 Arm 时代：128 核工作站已跑通 macOS 27 系统 — <strong>IT之家</strong></li>
+<li>🔹 5. 中国智能硬件出海，过去要说服消费者，现在还要说服 AI — <strong>爱范儿</strong></li>
 <li>🔹 5. “早期暗能量”或让宇宙年轻10亿岁 — <strong>科普中国网</strong></li>
-<li>🔹 5. 震惊瘫坐之余，我们如何思考 AI「神迹」 — <strong>少数派</strong></li>
+<li>🔹 5. 30 岁开始的养老计划，为了 80 岁还能独立拉屎 — <strong>少数派</strong></li>
 <li>🔹 5. 苹果似乎已停止为 iPhone 提供 iOS 26 安全更新？ — <strong>威锋网</strong></li>
-<li>🔹 5. 苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道 — <strong>极客公园</strong></li>
-<li>🔹 5. 三星电子Exynos 2700处理器已量产，NPU能效最高提升50% — <strong>36氪</strong></li>
-<li>🔹 5. Google Antigravity 圣诞假期重置 Gemini 使用额度 — <strong>Readhub</strong></li>
+<li>🔹 5. 雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道 — <strong>极客公园</strong></li>
+<li>🔹 5. 北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术 — <strong>36氪</strong></li>
+<li>🔹 5. 国家数据局：2027 年将深化全国一体化数据市场建设 — <strong>Readhub</strong></li>
+<li>🔹 6. 850吨纸书运往美国，AI巨头开始全球扫书，扫后即焚 — <strong>36氪</strong></li>
 </ul>
 
 <!-- TOPHUB_NEWS_END -->
