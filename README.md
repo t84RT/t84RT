@@ -170,66 +170,66 @@
 <!-- TOPHUB_NEWS_START -->
 
 <ul>
-<li>🔹 1. 中国AI背后的金主们 — <strong>36氪</strong></li>
-<li>🔹 1. 30 岁开始的养老计划，为了 80 岁还能独立拉屎 — <strong>少数派</strong></li>
-<li>🔹 1. 少卖了500万辆，2026车市的“痛苦之王” — <strong>虎嗅网</strong></li>
-<li>🔹 1. 在中国，三口之家已经不是主流了 — <strong>果壳</strong></li>
-<li>🔹 1. 消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进 — <strong>IT之家</strong></li>
-<li>🔹 1. 当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」 — <strong>爱范儿</strong></li>
+<li>🔹 1. 2027 年的新手机，都得先打赢 iPhone 17 — <strong>36氪</strong></li>
+<li>🔹 1. 本周看什么 | 最近值得一看的 10 部作品 — <strong>少数派</strong></li>
+<li>🔹 1. 一个时代结束了：网红阶层正大面积破产 — <strong>虎嗅网</strong></li>
+<li>🔹 1. 大学新生面对的最难问题：4年后，我的专业还能找到工作吗？ — <strong>果壳</strong></li>
+<li>🔹 1. “把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡 — <strong>IT之家</strong></li>
+<li>🔹 1. 当 AI 成为密码学「破壁人」，手机安全的底牌是什么？ — <strong>爱范儿</strong></li>
 <li>🔹 1. 为何太阳系所有行星都在同一平面上旋转？ — <strong>科普中国网</strong></li>
-<li>🔹 1. 派早报：国补带动销售超 2.4 万亿，将优化实施机制 — <strong>少数派</strong></li>
-<li>🔹 1. 标准版 iPhone 20 可能会比 iPhone 18 更轻薄且电池更大 — <strong>威锋网</strong></li>
-<li>🔹 1. 抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA — <strong>极客公园</strong></li>
-<li>🔹 1. 红杉押注，MirroS累计完成超亿美元融资：用代码重写物理世界｜智能涌现首发 — <strong>36氪</strong></li>
-<li>🔹 1. Turbos Finance 启动有序关停，用户需在 2027 年 2 月 26 日前提取资产 — <strong>Readhub</strong></li>
-<li>🔹 2. AI觉醒后的第一件事，居然是结婚生女？ — <strong>36氪</strong></li>
-<li>🔹 2. 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？ — <strong>少数派</strong></li>
-<li>🔹 2. 一个时代结束了：网红阶层正大面积破产 — <strong>虎嗅网</strong></li>
-<li>🔹 2. AI无意间揭开一段历史：阿波罗8号竟拍到了中国氢弹爆炸 — <strong>果壳</strong></li>
-<li>🔹 2. 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用 — <strong>IT之家</strong></li>
-<li>🔹 2. 早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密 — <strong>爱范儿</strong></li>
+<li>🔹 1. App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你 — <strong>少数派</strong></li>
+<li>🔹 1. 苹果将在日本发售限量版 AirTag 保护套 采用“盲盒”形式 — <strong>威锋网</strong></li>
+<li>🔹 1. DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元 — <strong>极客公园</strong></li>
+<li>🔹 1. 奋达科技：与特斯拉暂未有合作 — <strong>36氪</strong></li>
+<li>🔹 1. 圣元环保：牛磺酸项目已完成设备安装 力争早日实现投产 — <strong>Readhub</strong></li>
+<li>🔹 2. 8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议 — <strong>36氪</strong></li>
+<li>🔹 2. 城市漫步指南：如果在神户悠闲地「生活」一天 — <strong>少数派</strong></li>
+<li>🔹 2. 少卖了500万辆，2026车市的“痛苦之王” — <strong>虎嗅网</strong></li>
+<li>🔹 2. 南极冰盖突然增重几千亿吨？说好的全球变暖呢？ — <strong>果壳</strong></li>
+<li>🔹 2. 深圳 100 跑山赛女子冠军因携带的“充电宝未配充电线”被取消成绩，组委会回应称其装备“不符合竞赛规程” — <strong>IT之家</strong></li>
+<li>🔹 2. 建议连夜卸载 Claude，这才叫 AI 安全 — <strong>爱范儿</strong></li>
 <li>🔹 2. 我国学者揭示早期宇宙星际间重元素起源之谜 — <strong>科普中国网</strong></li>
-<li>🔹 2. 都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？ — <strong>少数派</strong></li>
-<li>🔹 2. OpenAI 将停止对 Intel Mac 的 ChatGPT 和 Codex 支持 — <strong>威锋网</strong></li>
-<li>🔹 2. 玩了这个「千禧年模型」，治愈了我的 AI 焦虑 — <strong>极客公园</strong></li>
-<li>🔹 2. 半年500场，黑客松正在发生什么变化？｜Live Notes — <strong>36氪</strong></li>
-<li>🔹 2. 全球 AI 大模型周调用量榜单出炉：Top 5 中国占四席 DeepSeek 占调用量半壁江山 — <strong>Readhub</strong></li>
-<li>🔹 3. MIT校长论文被疑造假，AI要查遍全球癌症论文？ — <strong>36氪</strong></li>
-<li>🔹 3. 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据 — <strong>少数派</strong></li>
+<li>🔹 2. 派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 — <strong>少数派</strong></li>
+<li>🔹 2. iPhone Duo 2 后置摄像头模组或将与 18 Pro 的设计相似 — <strong>威锋网</strong></li>
+<li>🔹 2. 把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」 — <strong>极客公园</strong></li>
+<li>🔹 2. 碧桂园地产旗下多地股权被冻结 — <strong>36氪</strong></li>
+<li>🔹 3. 被韩国人疯抢的中国“邪恶主食”，身价已经超过车厘子了 — <strong>36氪</strong></li>
+<li>🔹 3. 30 岁开始的养老计划，为了 80 岁还能独立拉屎 — <strong>少数派</strong></li>
 <li>🔹 3. 知识已死 — <strong>虎嗅网</strong></li>
-<li>🔹 3. 2026年的假科普，连无穷小亮都扛不住了。 — <strong>果壳</strong></li>
-<li>🔹 3. 华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片 — <strong>IT之家</strong></li>
-<li>🔹 3. 鸿蒙的第一个 1 亿，属于谁？ — <strong>爱范儿</strong></li>
+<li>🔹 3. 在中国，三口之家已经不是主流了 — <strong>果壳</strong></li>
+<li>🔹 3. 打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年 — <strong>IT之家</strong></li>
+<li>🔹 3. 早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架 — <strong>爱范儿</strong></li>
 <li>🔹 3. 比“胖五”更能扛！我国新一代载人运载火箭要来了 — <strong>科普中国网</strong></li>
-<li>🔹 3. 99 元，给新的一年留一点惊喜 — <strong>少数派</strong></li>
-<li>🔹 3. iPhone 18/18e 和 iPhone Air 2 机模新图片曝光 — <strong>威锋网</strong></li>
-<li>🔹 3. 蚂蚁、声湃等中国公司限制 Claude 爬取；传新款小米 SU7 Ultra 明年二季度上市；25% 游戏玩家拒绝 AI 生成游戏 — <strong>极客公园</strong></li>
-<li>🔹 3. 在平安夜，聊聊创业、增长和自由｜Page0 Table Vol.01 — <strong>36氪</strong></li>
-<li>🔹 3. 海关总署推出支持北京（京津冀）国际科技创新中心建设 15 条举措 — <strong>Readhub</strong></li>
-<li>🔹 4. 曾签下王石的“户外鼻祖”，卖冲锋衣亏了1400万，卖芯片反赚8000万 — <strong>36氪</strong></li>
-<li>🔹 4. 怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」 — <strong>少数派</strong></li>
+<li>🔹 3. 标准版 iPhone 20 可能会比 iPhone 18 更轻薄且电池更大 — <strong>威锋网</strong></li>
+<li>🔹 3. 自变量，要给造机器人的同行卖「大脑」了 — <strong>极客公园</strong></li>
+<li>🔹 3. 今年贸促会共审批出国展览计划1781项 — <strong>36氪</strong></li>
+<li>🔹 3. 深演智能：拟回购不超过 2 亿港元的 H 股 — <strong>Readhub</strong></li>
+<li>🔹 4. 突发：Claude被全网抵制，暗藏扫描器监控用户，Anthropic承认了 — <strong>36氪</strong></li>
+<li>🔹 4. 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？ — <strong>少数派</strong></li>
 <li>🔹 4. 厌倦AI的欧美人，要给中国硬件老板清虚火 — <strong>虎嗅网</strong></li>
-<li>🔹 4. 人类有可能造出黄金，但人类造出黄金不太可能 — <strong>果壳</strong></li>
-<li>🔹 4. 腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间 — <strong>IT之家</strong></li>
-<li>🔹 4. 这套挂在墙上的音响，装下了半个世纪的听歌史 — <strong>爱范儿</strong></li>
+<li>🔹 4. AI无意间揭开一段历史：阿波罗8号竟拍到了中国氢弹爆炸 — <strong>果壳</strong></li>
+<li>🔹 4. 智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！ — <strong>IT之家</strong></li>
+<li>🔹 4. 一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频 — <strong>爱范儿</strong></li>
 <li>🔹 4. 5G演进已开始，6G研究正进行 — <strong>科普中国网</strong></li>
-<li>🔹 4. 本周看什么 | 最近值得一看的 10 部作品 — <strong>少数派</strong></li>
-<li>🔹 4. 苹果此前在日本向用户提供天气预报时未持有相关许可 — <strong>威锋网</strong></li>
-<li>🔹 4. 在迪拜，我摸到了一只很不一样的仿生灵巧手 — <strong>极客公园</strong></li>
-<li>🔹 4. 用一台电脑打开人生支线，谁说生活只有一种剧本？｜鸿蒙电脑玩家报告 — <strong>36氪</strong></li>
-<li>🔹 5. 中年男人的“国民神车”，倒在了2026年冬天 — <strong>36氪</strong></li>
-<li>🔹 5. App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔 — <strong>少数派</strong></li>
+<li>🔹 4. 教育的新目标，绝不是换套题来做 — <strong>少数派</strong></li>
+<li>🔹 4. OpenAI 将停止对 Intel Mac 的 ChatGPT 和 Codex 支持 — <strong>威锋网</strong></li>
+<li>🔹 4. Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？ — <strong>极客公园</strong></li>
+<li>🔹 4. 摩尔线程推出具身智能全栈平台并成立伙伴联盟 — <strong>36氪</strong></li>
+<li>🔹 4. 上线 60 天事务托管量突破 1000 万项，灵光加速迈向主动式 AI 助理时代 — <strong>Readhub</strong></li>
+<li>🔹 5. 谷歌给Gemini数学能力上锁，碰这三条红线直接拒答 — <strong>36氪</strong></li>
+<li>🔹 5. 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm — <strong>少数派</strong></li>
 <li>🔹 5. 俞浩敲开了刘强东的门 — <strong>虎嗅网</strong></li>
-<li>🔹 5. 拆除核反应堆时，他们移开一块铅板，意外发现了 6 个字…… — <strong>果壳</strong></li>
-<li>🔹 5. 华为何刚称 PC 体验过关是鸿蒙下个里程碑，预期发货超 500 万台才能达到相对手机几千万、上亿水平 — <strong>IT之家</strong></li>
-<li>🔹 5. 早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻 — <strong>爱范儿</strong></li>
+<li>🔹 5. 2026年的假科普，连无穷小亮都扛不住了。 — <strong>果壳</strong></li>
+<li>🔹 5. 王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品 — <strong>IT之家</strong></li>
+<li>🔹 5. 史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3 — <strong>爱范儿</strong></li>
 <li>🔹 5. “早期暗能量”或让宇宙年轻10亿岁 — <strong>科普中国网</strong></li>
-<li>🔹 5. 城市漫步指南：如果在神户悠闲地「生活」一天 — <strong>少数派</strong></li>
-<li>🔹 5. 新版 Linux 测试版支持 MacBook Neo 及 M6 Mac — <strong>威锋网</strong></li>
-<li>🔹 5. 雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能 — <strong>极客公园</strong></li>
-<li>🔹 5. 8点1氪丨雷军：暂无造火箭计划；开业仅四个多月，贾国龙旗下“天边羊多”首店停业；Anthropic在东亚收书超850吨，扫描后全部销毁 — <strong>36氪</strong></li>
-<li>🔹 6. 刚刚，AI解决马桶水溅屁股难题 — <strong>36氪</strong></li>
-<li>🔹 6. 派评 | 近期值得关注的 App — <strong>少数派</strong></li>
+<li>🔹 5. 一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势 — <strong>少数派</strong></li>
+<li>🔹 5. iPhone 18/18e 和 iPhone Air 2 机模新图片曝光 — <strong>威锋网</strong></li>
+<li>🔹 5. 吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台 — <strong>极客公园</strong></li>
+<li>🔹 5. 蔚蓝恒星创始人许润来入选2026福布斯中国30 Under 30榜单 — <strong>36氪</strong></li>
+<li>🔹 5. 月之暗面 Kimi K3.2 Flash AiPy Pro 2.3 上线 多功能升级 — <strong>Readhub</strong></li>
+<li>🔹 6. 优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线 — <strong>36氪</strong></li>
+<li>🔹 6. 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据 — <strong>少数派</strong></li>
 </ul>
 
 <!-- TOPHUB_NEWS_END -->
